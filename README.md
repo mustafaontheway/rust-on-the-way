@@ -1,4 +1,4 @@
-# Rust Language & Web3 FinTech:
+# Rust Language:
 
 * Rust Language (From Basic to Advanced)
 
@@ -13,3 +13,5 @@
   * ICP
 
 * Macroquad Games
+
+* Bevy? (Later...)
