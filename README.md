@@ -13,5 +13,3 @@
   * ICP
 
 * Macroquad Games
-
-* Bevy? (Later...)
