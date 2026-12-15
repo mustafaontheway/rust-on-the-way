@@ -1,4 +1,4 @@
-** Common Cargo Commands:
+* Common Cargo Commands:
 
 cargo new — create a project
 
